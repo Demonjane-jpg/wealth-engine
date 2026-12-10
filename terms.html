@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms of Service — Wealth Engine</title>
+  <meta name="description" content="Terms of Service for Wealth Engine, covering local-first financial media automation, AI disclosures, educational disclaimers, and third-party social media API integrations.">
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand-link" href="index.html" aria-label="Wealth Engine Home">
+        <img class="brand-logo-sm" src="assets/logo.jpg" alt="Wealth Engine Logo">
+        <span class="brand-wordmark">WEALTH<span>ENGINE</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Toggle navigation" onclick="document.getElementById('nav-links').classList.toggle('open')">Menu</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#features">Features</a></li>
+        <li><a href="index.html#security">Security</a></li>
+        <li><a class="active" href="terms.html">Terms of Service</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="data-deletion.html">Data Deletion</a></li>
+        <li><a class="nav-cta" href="mailto:wealthengineai784@gmail.com">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="eyebrow">Legal Documentation</div>
+      <h1>Terms of Service</h1>
+      <div class="page-meta">
+        <span><strong>Effective Date:</strong> December 10, 2026</span>
+        <span><strong>Last Updated:</strong> December 10, 2026</span>
+        <span><strong>Contact:</strong> <a href="mailto:wealthengineai784@gmail.com">wealthengineai784@gmail.com</a></span>
+      </div>
+    </div>
+  </section>
+
+  <main class="container legal-layout">
+    <aside class="toc-card" aria-label="Table of Contents">
+      <p class="toc-title">On This Page</p>
+      <ul class="toc-list">
+        <li><a href="#acceptance">1. Acceptance of Terms</a></li>
+        <li><a href="#service">2. Description of Service</a></li>
+        <li><a href="#disclaimer">3. Educational &amp; Non-Advice Disclaimer</a></li>
+        <li><a href="#ai-usage">4. AI &amp; Synthetic Media Disclosures</a></li>
+        <li><a href="#integrations">5. Social Media &amp; API Integrations</a></li>
+        <li><a href="#responsibilities">6. Operator Responsibilities</a></li>
+        <li><a href="#ip">7. Intellectual Property &amp; Licensing</a></li>
+        <li><a href="#privacy-deletion">8. Privacy &amp; Account Disconnection</a></li>
+        <li><a href="#liability">9. Warranties &amp; Limitation of Liability</a></li>
+        <li><a href="#changes">10. Changes &amp; Contact</a></li>
+      </ul>
+    </aside>
+
+    <article class="legal-content">
+      <h2 id="acceptance">1. Acceptance of Terms</h2>
+      <p>
+        These Terms of Service (&ldquo;Terms&rdquo;) govern your access to and use of the <strong>Wealth Engine</strong>
+        website, desktop application (<strong>WealthEngine AI</strong>), and authorized social media publishing
+        workflows (collectively, the &ldquo;Service&rdquo;), operated in connection with <em>The Wealth Mechanism</em>
+        educational media brand. By accessing this website or operating the Wealth Engine software, you agree to be
+        bound by these Terms and our <a href="privacy.html">Privacy Policy</a>.
+      </p>
+
+      <h2 id="service">2. Description of Service</h2>
+      <p>
+        Wealth Engine is a local-first Windows desktop application designed to research publicly available financial
+        and macroeconomic information, verify factual claims against primary sources, produce educational long-form
+        documentaries and short-form vertical videos using local hardware-accelerated AI and motion-graphics tools,
+        enforce technical and editorial quality gates, and publish user-authorized media to connected social media
+        accounts via official platform APIs.
+      </p>
+      <p>
+        Wealth Engine operates locally on the user&rsquo;s workstation and does not provide cloud-hosted SaaS accounts,
+        brokerage services, investment management, or financial advisory services.
+      </p>
+
+      <h2 id="disclaimer">3. Educational &amp; Non-Financial-Advice Disclaimer</h2>
+      <div class="callout callout-amber">
+        <strong>Important Notice:</strong> All videos, scripts, charts, captions, and materials researched, generated,
+        or published through Wealth Engine and <em>The Wealth Mechanism</em> are strictly for informational and
+        educational purposes only. Nothing produced by the Service constitutes individualized financial, investment,
+        legal, accounting, or tax advice, nor a recommendation or solicitation to buy, sell, or hold any security or
+        financial instrument.
+      </div>
+      <p>
+        Wealth Engine enforces automated compliance screening designed to block misleading &ldquo;guaranteed return&rdquo;
+        or &ldquo;get rich overnight&rdquo; claims and verifies numerical figures against public primary sources
+        (such as SEC EDGAR, U.S. Treasury, Bureau of Labor Statistics, World Bank, Statistics Canada, Bank of Canada,
+        and optional FRED data). However, economic data may be revised over time, and viewers should consult a
+        qualified licensed professional before making financial decisions.
+      </p>
+
+      <h2 id="ai-usage">4. AI &amp; Synthetic Media Usage and Disclosures</h2>
+      <p>
+        Wealth Engine uses authorized local artificial intelligence models and programmatic media tools to assist with
+        research synthesis, script drafting, neural voiceover synthesis (such as Kokoro-82M), word-level speech
+        alignment (faster-whisper), procedural background music, vector financial charts, and video assembly.
+      </p>
+      <ul>
+        <li><strong>Mandatory Platform Flags:</strong> Where supported by connected platform APIs, Wealth Engine programmatically marks AI-assisted content &mdash; including setting <code>is_aigc</code> on TikTok Content Posting API submissions and <code>containsSyntheticMedia</code> on YouTube Data API v3 uploads.</li>
+        <li><strong>Description Disclosures:</strong> Published media descriptions include clear disclosures noting the use of authorized AI and programmatic tools, as well as educational disclaimers and any applicable paid sponsorship or affiliate disclosures.</li>
+        <li><strong>Post-Publication Accuracy Monitoring:</strong> Wealth Engine includes automated fact-staleness and error monitoring to flag outdated or materially erroneous figures and support correction workflows.</li>
+      </ul>
+
+      <h2 id="integrations">5. Third-Party Social Media &amp; Data Integrations</h2>
+      <p>
+        Wealth Engine integrates with third-party platforms strictly through official OAuth 2.0 authorization flows
+        initiated by the account owner, including:
+      </p>
+      <ul>
+        <li><strong>TikTok:</strong> TikTok Content Posting API (<code>user.info.basic</code>, <code>video.upload</code>, <code>video.publish</code>) for uploading short-form educational videos and checking publish status. Prior to TikTok App Audit approval, uploads are restricted to <code>SELF_ONLY</code> visibility in accordance with TikTok platform rules.</li>
+        <li><strong>YouTube (Google):</strong> YouTube Data API v3 and YouTube Analytics API v2 for uploading long-form videos, Shorts, thumbnails, chapters, captions, synthetic media metadata, and retrieving verified channel analytics.</li>
+        <li><strong>Facebook &amp; Instagram (Meta):</strong> Meta Graph API for publishing Facebook Page Videos, Facebook Page Reels, and Instagram Professional Account Reels.</li>
+        <li><strong>Pinterest:</strong> Pinterest API v5 for publishing Video Pins to authorized boards.</li>
+        <li><strong>Optional &amp; Local Export Platforms:</strong> Additional platforms (such as X, Snapchat Spotlight, or Threads) remain in local authorized export fallback mode unless explicitly configured and authorized under applicable platform terms.</li>
+      </ul>
+      <p>
+        Your use of any connected third-party platform remains subject to that platform&rsquo;s own Terms of Service,
+        Developer Policies, and Community Guidelines (including TikTok&rsquo;s Terms of Service, YouTube&rsquo;s Terms
+        of Service, Meta&rsquo;s Terms of Service, and Pinterest&rsquo;s Terms of Service). Wealth Engine is an
+        independent software tool and is not endorsed by, sponsored by, or affiliated with TikTok, Google/YouTube,
+        Meta, or Pinterest.
+      </p>
+
+      <h2 id="responsibilities">6. Operator Responsibilities &amp; Acceptable Use</h2>
+      <p>When using Wealth Engine, you agree to:</p>
+      <ul>
+        <li>Connect only social media accounts that you own or are expressly authorized to manage.</li>
+        <li>Comply with all applicable laws, advertising/FTC disclosure regulations, copyright rules, and connected platform policies and rate limits.</li>
+        <li>Refrain from using the Service to distribute spam, deceptive financial promotions, copyright-infringing media, or undisclosed synthetic media.</li>
+        <li>Maintain the security of your local Windows workstation and Windows user account protecting Windows Credential Manager.</li>
+      </ul>
+
+      <h2 id="ip">7. Intellectual Property &amp; Asset Licensing</h2>
+      <p>
+        The Wealth Engine name, logo, website content, and original software architecture are the property of Wealth
+        Engine and its operator. Within the application, Wealth Engine maintains a commercial license registry to
+        verify licensing terms for software tools, local AI models, voices, fonts, procedural audio, and public-domain
+        or Creative Commons editorial imagery (such as Wikimedia Commons), automatically preserving required
+        attributions in published descriptions.
+      </p>
+
+      <h2 id="privacy-deletion">8. Privacy, Security &amp; Account Disconnection</h2>
+      <p>
+        We are committed to local-first data minimization and transparent security controls. Please review our
+        <a href="privacy.html">Privacy Policy</a> for complete details on how OAuth tokens, API keys, and media data
+        are stored and processed. You may disconnect any social media account and delete all locally stored tokens and
+        application data at any time by following our
+        <a href="data-deletion.html">Account Disconnection &amp; Data Deletion Instructions</a>.
+      </p>
+
+      <h2 id="liability">9. Disclaimer of Warranties &amp; Limitation of Liability</h2>
+      <p>
+        THE SERVICE AND THIS WEBSITE ARE PROVIDED &ldquo;AS IS&rdquo; AND &ldquo;AS AVAILABLE,&rdquo; WITHOUT
+        WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE,
+        NON-INFRINGEMENT, OR UNINTERRUPTED AVAILABILITY OF THIRD-PARTY APIS.
+      </p>
+      <p>
+        To the maximum extent permitted by applicable law, Wealth Engine and its operator shall not be liable for any
+        indirect, incidental, special, consequential, or punitive damages, or any loss of profits, revenue, data, or
+        account access arising out of or related to your use of the Service or any third-party platform API changes,
+        rate limits, or moderation decisions.
+      </p>
+
+      <h2 id="changes">10. Modifications &amp; Contact Information</h2>
+      <p>
+        We may update these Terms periodically to reflect changes in Wealth Engine&rsquo;s functionality, connected
+        platform requirements, or applicable legal standards. The &ldquo;Last Updated&rdquo; date at the top of this
+        page indicates the latest revision.
+      </p>
+      <p>
+        For questions regarding these Terms, compliance inquiries, or platform verification, please contact us at:
+        <a href="mailto:wealthengineai784@gmail.com">wealthengineai784@gmail.com</a>.
+      </p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-link" href="index.html">
+            <img class="brand-logo-sm" src="assets/logo.jpg" alt="Wealth Engine Logo">
+            <span class="brand-wordmark">WEALTH<span>ENGINE</span></span>
+          </a>
+          <p>
+            Local-first financial education research, AI-assisted documentary &amp; short-form media production, and
+            authorized social publishing platform.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Documentation</h4>
+          <ul>
+            <li><a href="index.html">Homepage</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="data-deletion.html">Account Disconnection &amp; Data Deletion</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact &amp; Support</h4>
+          <ul>
+            <li><a href="mailto:wealthengineai784@gmail.com">wealthengineai784@gmail.com</a></li>
+            <li><a href="data-deletion.html#email-request">Privacy &amp; Deletion Inquiries</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Wealth Engine. All rights reserved.</span>
+        <span>Contact: <a href="mailto:wealthengineai784@gmail.com">wealthengineai784@gmail.com</a></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

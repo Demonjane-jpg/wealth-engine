@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://demonjane-jpg.github.io/wealth-engine/sitemap.xml

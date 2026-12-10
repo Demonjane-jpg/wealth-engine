@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Wealth Engine</title>
+  <meta name="description" content="Privacy Policy for Wealth Engine explaining local-first data handling, OAuth 2.0 scopes, Windows Credential Manager & Fernet encryption, local AI processing, and data deletion.">
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand-link" href="index.html" aria-label="Wealth Engine Home">
+        <img class="brand-logo-sm" src="assets/logo.jpg" alt="Wealth Engine Logo">
+        <span class="brand-wordmark">WEALTH<span>ENGINE</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Toggle navigation" onclick="document.getElementById('nav-links').classList.toggle('open')">Menu</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#features">Features</a></li>
+        <li><a href="index.html#security">Security</a></li>
+        <li><a href="terms.html">Terms of Service</a></li>
+        <li><a class="active" href="privacy.html">Privacy Policy</a></li>
+        <li><a href="data-deletion.html">Data Deletion</a></li>
+        <li><a class="nav-cta" href="mailto:wealthengineai784@gmail.com">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="eyebrow">Privacy &amp; Data Protection</div>
+      <h1>Privacy Policy</h1>
+      <div class="page-meta">
+        <span><strong>Effective Date:</strong> December 10, 2026</span>
+        <span><strong>Last Updated:</strong> December 10, 2026</span>
+        <span><strong>Contact:</strong> <a href="mailto:wealthengineai784@gmail.com">wealthengineai784@gmail.com</a></span>
+      </div>
+    </div>
+  </section>
+
+  <main class="container legal-layout">
+    <aside class="toc-card" aria-label="Table of Contents">
+      <p class="toc-title">On This Page</p>
+      <ul class="toc-list">
+        <li><a href="#overview">1. Local-First Overview</a></li>
+        <li><a href="#data-collected">2. Data Accessed &amp; Processed</a></li>
+        <li><a href="#scopes">3. Social Media OAuth Scopes</a></li>
+        <li><a href="#how-used">4. How Data Is Used</a></li>
+        <li><a href="#ai-privacy">5. Local AI Processing</a></li>
+        <li><a href="#security">6. Credential Storage &amp; Security</a></li>
+        <li><a href="#retention">7. Data Retention &amp; Lifecycle</a></li>
+        <li><a href="#website-visitors">8. Website Visitors &amp; Cookies</a></li>
+        <li><a href="#rights">9. Disconnection &amp; Deletion Rights</a></li>
+        <li><a href="#contact">10. Children, Updates &amp; Contact</a></li>
+      </ul>
+    </aside>
+
+    <article class="legal-content">
+      <h2 id="overview">1. Local-First Privacy Architecture</h2>
+      <div class="callout callout-emerald">
+        <strong>Core Privacy Commitment:</strong> Wealth Engine (<strong>WealthEngine AI</strong>) is a local-first
+        Windows desktop application. We do <strong>not</strong> operate a central cloud server that collects, stores,
+        aggregates, or resells your social media credentials, OAuth tokens, or private account data. All credentials,
+        databases, and media processing remain strictly on the operator&rsquo;s local machine.
+      </div>
+      <p>
+        This Privacy Policy describes how Wealth Engine handles information when you visit this website or connect
+        authorized third-party social media accounts inside the Wealth Engine desktop software.
+      </p>
+
+      <h2 id="data-collected">2. Information Accessed and Processed</h2>
+      <p>Depending on which integrations you explicitly authorize, Wealth Engine processes only the minimum data needed to operate:</p>
+      <ul>
+        <li><strong>OAuth 2.0 Tokens &amp; Client Credentials:</strong> Access tokens, refresh tokens, token expiration timestamps, granted permission scopes, and platform identifiers (such as channel ID, Page ID, Instagram Business Account ID, or Pinterest Board ID) obtained directly from the platform after your explicit OAuth consent. <strong>Wealth Engine never collects or stores account passwords.</strong></li>
+        <li><strong>Authorized Media &amp; Publishing Metadata:</strong> Locally generated educational videos, titles, descriptions, hashtags, thumbnails, captions, synthetic-media flags, and API publication receipts/status responses needed to confirm delivery.</li>
+        <li><strong>Channel Performance Analytics:</strong> Where authorized (for example, via YouTube Analytics API), aggregate video performance and monetization metrics stored locally in SQLite to evaluate content quality and verified revenue reporting.</li>
+        <li><strong>Public Macroeconomic &amp; Editorial Data:</strong> Read-only publicly available datasets retrieved from SEC EDGAR, U.S. Treasury, U.S. Bureau of Labor Statistics (BLS), World Bank, Statistics Canada, Bank of Canada Valet, optional Federal Reserve Bank of St. Louis (FRED), and Wikimedia Commons.</li>
+        <li><strong>Support Communications:</strong> If you email <a href="mailto:wealthengineai784@gmail.com">wealthengineai784@gmail.com</a>, we receive your email address and the contents of your message solely to respond to your inquiry.</li>
+      </ul>
+
+      <h2 id="scopes">3. Social Media Integrations &amp; OAuth Scopes</h2>
+      <p>Wealth Engine requests only official, platform-documented OAuth 2.0 scopes required for publishing and status/analytics verification:</p>
+      <div class="data-table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Platform</th>
+              <th>API &amp; Requested Scopes</th>
+              <th>Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>TikTok</strong></td>
+              <td>TikTok Content Posting API v2:<br><code>user.info.basic</code>, <code>video.upload</code>, <code>video.publish</code></td>
+              <td>Authenticate connected creator account, upload educational short-form videos with <code>is_aigc</code> disclosure, and poll publish status.</td>
+            </tr>
+            <tr>
+              <td><strong>YouTube (Google)</strong></td>
+              <td>YouTube Data API v3 &amp; Analytics API v2:<br><code>youtube.upload</code>, <code>youtube</code>, <code>yt-analytics.readonly</code>, <code>youtube.force-ssl</code></td>
+              <td>Upload long-form documentaries and Shorts, set chapters/captions/thumbnails and <code>containsSyntheticMedia</code> flags, and read verified channel analytics.</td>
+            </tr>
+            <tr>
+              <td><strong>Facebook &amp; Instagram (Meta)</strong></td>
+              <td>Meta Graph API v21.0:<br><code>pages_show_list</code>, <code>pages_read_engagement</code>, <code>pages_manage_posts</code>, <code>instagram_basic</code>, <code>instagram_content_publish</code></td>
+              <td>Publish authorized Facebook Page Videos, Facebook Page Reels, and Instagram Professional Reels and read basic engagement metrics.</td>
+            </tr>
+            <tr>
+              <td><strong>Pinterest</strong></td>
+              <td>Pinterest API v5:<br><code>boards:read</code>, <code>pins:read</code>, <code>pins:write</code>, <code>user_accounts:read</code></td>
+              <td>Identify authorized boards, upload educational Video Pins, and verify pin processing status.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Optional integrations (such as X, Snapchat Spotlight, or Threads) are inactive by default under Wealth Engine&rsquo;s
+        <code>$0</code> recurring API budget rule and operate via local export packages unless explicitly authorized by the user.
+      </p>
+
+      <h2 id="how-used">4. How Information Is Used and Shared</h2>
+      <p>Information processed by Wealth Engine is used strictly to:</p>
+      <ul>
+        <li>Authenticate and silently refresh user-authorized OAuth 2.0 sessions for connected social accounts.</li>
+        <li>Upload, publish, and verify educational videos, metadata, and mandatory AI/educational disclosures on the platforms you choose.</li>
+        <li>Maintain local operational logs, quota ledgers, 30-day originality cooldown records, and factual verification history.</li>
+      </ul>
+      <p>
+        <strong>Zero Data Selling or Third-Party Advertising:</strong> Wealth Engine does not sell, rent, trade, or
+        disclose OAuth tokens, social account data, or analytics to data brokers, advertisers, or third parties. Data
+        leaves your local workstation only when transmitted directly to the official API endpoints of the platforms you
+        have authorized (e.g., <code>open.tiktokapis.com</code>, <code>googleapis.com</code>,
+        <code>graph.facebook.com</code>, <code>api.pinterest.com</code>) or when fetching public read-only research data.
+      </p>
+
+      <h2 id="ai-privacy">5. Local-First AI Processing</h2>
+      <p>
+        All AI workloads in Wealth Engine &mdash; including local language model inference (via LM Studio on
+        <code>127.0.0.1</code> or locally managed <code>llama.cpp</code>), neural text-to-speech (<code>Kokoro-82M</code>),
+        word-level transcription alignment (<code>faster-whisper</code>), procedural audio synthesis, and GPU video
+        rendering &mdash; execute locally on the operator&rsquo;s own hardware. User OAuth tokens, credentials, and
+        private social media data are never sent to external third-party cloud AI APIs or used to train external AI models.
+      </p>
+
+      <h2 id="security">6. Credential Storage &amp; Security Controls</h2>
+      <ul>
+        <li><strong>Windows Credential Manager:</strong> API keys, OAuth Client IDs, OAuth Client Secrets, and the master encryption key are stored in the Windows OS Credential Manager under the <code>WealthEngineAI</code> service namespace.</li>
+        <li><strong>Fernet Envelope Encryption:</strong> Larger OAuth token bundles (<code>access_token</code>, <code>refresh_token</code>, scopes, expiry, and platform IDs) are encrypted locally at rest using Fernet authenticated symmetric encryption (AES-128-CBC with HMAC-SHA256) in <code>data/vault/oauth_&lt;provider&gt;.enc</code>.</li>
+        <li><strong>OAuth 2.0 PKCE &amp; CSRF Protection:</strong> Browser sign-in uses an ephemeral local loopback callback server (<code>http://127.0.0.1:8765/callback/&lt;provider&gt;</code>) with cryptographic <code>state</code> verification and RFC 7636 S256 PKCE where supported (including TikTok and YouTube).</li>
+        <li><strong>Immutable Safety Kernel:</strong> Application policy rules prohibit exporting credentials (<code>allow_credential_export = False</code>) and enforce path-jail, symlink/junction, and Windows file-ownership checks on automated storage cleanup.</li>
+      </ul>
+
+      <h2 id="retention">7. Data Retention &amp; Local Lifecycle</h2>
+      <ul>
+        <li><strong>OAuth Tokens &amp; Credentials:</strong> Retained locally only while the integration remains connected, and deleted immediately when you disconnect an account or remove local vault/credential entries.</li>
+        <li><strong>Rendered Media Files:</strong> After verified publication, archived video copies follow a jailed 7-day local retention period before automatic local cleanup.</li>
+        <li><strong>Local Operational Database:</strong> Research citations, fact-check logs, license attributions, and publication history are stored locally in SQLite (with local compressed backups) solely under your control and can be deleted at any time.</li>
+        <li><strong>Email Support Inquiries:</strong> Emails sent to <a href="mailto:wealthengineai784@gmail.com">wealthengineai784@gmail.com</a> are retained only as long as needed to resolve your request and deleted within 30 days of a deletion request.</li>
+      </ul>
+
+      <h2 id="website-visitors">8. Website Visitors, Cookies &amp; Hosting</h2>
+      <p>
+        This informational website is a static site hosted on GitHub Pages over HTTPS. Wealth Engine does
+        <strong>not</strong> set tracking cookies, advertising pixels, behavioral analytics scripts, or third-party
+        ad trackers on this website. Standard web server connection logs (such as IP address and user agent) may be
+        processed by GitHub as our static hosting provider in accordance with the
+        <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub General Privacy Statement</a>.
+      </p>
+
+      <h2 id="rights">9. Account Disconnection &amp; Data Deletion Rights</h2>
+      <p>
+        You maintain full control over your connected social media accounts and local data at all times. You may revoke
+        Wealth Engine&rsquo;s OAuth permissions directly within TikTok, Google/YouTube, Meta (Facebook/Instagram), or
+        Pinterest, and delete all locally encrypted tokens, Windows Credential Manager entries, databases, and media files
+        at any time.
+      </p>
+      <p>
+        For complete step-by-step instructions, please visit our dedicated
+        <a href="data-deletion.html">Account Disconnection &amp; Data Deletion Instructions</a> page.
+      </p>
+
+      <h2 id="contact">10. Children&rsquo;s Privacy, Policy Updates &amp; Contact</h2>
+      <p>
+        Wealth Engine is intended for adult creators and operators (18+) and does not knowingly collect personal
+        information from children under 13 (or the applicable age of digital consent in your jurisdiction).
+      </p>
+      <p>
+        We may update this Privacy Policy from time to time to reflect updates to our application or platform API
+        requirements. Any changes will be posted on this page with an updated &ldquo;Last Updated&rdquo; date.
+      </p>
+      <p>
+        If you have questions about this Privacy Policy, data protection, or deletion requests, please email:
+        <a href="mailto:wealthengineai784@gmail.com">wealthengineai784@gmail.com</a>.
+      </p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-link" href="index.html">
+            <img class="brand-logo-sm" src="assets/logo.jpg" alt="Wealth Engine Logo">
+            <span class="brand-wordmark">WEALTH<span>ENGINE</span></span>
+          </a>
+          <p>
+            Local-first financial education research, AI-assisted documentary &amp; short-form media production, and
+            authorized social publishing platform.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Documentation</h4>
+          <ul>
+            <li><a href="index.html">Homepage</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="data-deletion.html">Account Disconnection &amp; Data Deletion</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact &amp; Support</h4>
+          <ul>
+            <li><a href="mailto:wealthengineai784@gmail.com">wealthengineai784@gmail.com</a></li>
+            <li><a href="data-deletion.html#email-request">Privacy &amp; Deletion Inquiries</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Wealth Engine. All rights reserved.</span>
+        <span>Contact: <a href="mailto:wealthengineai784@gmail.com">wealthengineai784@gmail.com</a></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

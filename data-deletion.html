@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Account Disconnection &amp; Data Deletion — Wealth Engine</title>
+  <meta name="description" content="Step-by-step instructions to disconnect TikTok, YouTube, Meta, and Pinterest accounts from Wealth Engine and permanently delete locally stored OAuth tokens and data.">
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand-link" href="index.html" aria-label="Wealth Engine Home">
+        <img class="brand-logo-sm" src="assets/logo.jpg" alt="Wealth Engine Logo">
+        <span class="brand-wordmark">WEALTH<span>ENGINE</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Toggle navigation" onclick="document.getElementById('nav-links').classList.toggle('open')">Menu</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#features">Features</a></li>
+        <li><a href="index.html#security">Security</a></li>
+        <li><a href="terms.html">Terms of Service</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a class="active" href="data-deletion.html">Data Deletion</a></li>
+        <li><a class="nav-cta" href="mailto:wealthengineai784@gmail.com">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="eyebrow">User Control &amp; Compliance</div>
+      <h1>Account Disconnection &amp; Data Deletion</h1>
+      <div class="page-meta">
+        <span><strong>Last Updated:</strong> December 10, 2026</span>
+        <span><strong>Support Email:</strong> <a href="mailto:wealthengineai784@gmail.com">wealthengineai784@gmail.com</a></span>
+      </div>
+    </div>
+  </section>
+
+  <main class="container legal-layout">
+    <aside class="toc-card" aria-label="Table of Contents">
+      <p class="toc-title">On This Page</p>
+      <ul class="toc-list">
+        <li><a href="#how-it-works">Overview</a></li>
+        <li><a href="#revoke-platforms">1. Revoke Platform Access</a></li>
+        <li><a href="#delete-credentials">2. Delete Local Tokens &amp; Keys</a></li>
+        <li><a href="#delete-local-data">3. Delete Local App Data</a></li>
+        <li><a href="#email-request">4. Email Deletion Request</a></li>
+      </ul>
+    </aside>
+
+    <article class="legal-content">
+      <h2 id="how-it-works">How Account Disconnection &amp; Data Deletion Works</h2>
+      <div class="callout callout-emerald">
+        <strong>No Remote Cloud Database:</strong> Wealth Engine runs locally on your Windows workstation and does not
+        store copies of your OAuth tokens, passwords, or social media account data on any remote Wealth Engine server.
+        Revoking access on the connected social platform and removing your local encrypted vault files immediately and
+        permanently terminates all access and deletes all stored credentials.
+      </div>
+
+      <h2 id="revoke-platforms">1. Revoke OAuth Access on Connected Platforms</h2>
+      <p>You can immediately revoke Wealth Engine&rsquo;s publishing and read permissions directly from any connected social media platform:</p>
+
+      <div class="step-card">
+        <h3><span class="step-num">1</span> Disconnect TikTok</h3>
+        <ol>
+          <li>Open the <strong>TikTok</strong> app or sign in at <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">tiktok.com</a>.</li>
+          <li>Go to <strong>Profile &rarr; Menu (&equiv;) &rarr; Settings and privacy &rarr; Security and permissions</strong>.</li>
+          <li>Select <strong>Apps and services permissions</strong> (or <strong>Manage app permissions</strong>).</li>
+          <li>Select <strong>Wealth Engine</strong> and tap <strong>Remove access</strong> to immediately invalidate all OAuth access and refresh tokens.</li>
+        </ol>
+      </div>
+
+      <div class="step-card">
+        <h3><span class="step-num">2</span> Disconnect YouTube (Google Account)</h3>
+        <ol>
+          <li>Visit your Google Account permissions page at <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">myaccount.google.com/permissions</a>.</li>
+          <li>Locate <strong>Wealth Engine</strong> under <em>Third-party apps &amp; services</em>.</li>
+          <li>Select <strong>Delete all connections you have with Wealth Engine</strong> and confirm.</li>
+        </ol>
+      </div>
+
+      <div class="step-card">
+        <h3><span class="step-num">3</span> Disconnect Facebook &amp; Instagram (Meta)</h3>
+        <ol>
+          <li>Open Facebook and navigate to <strong>Settings &amp; privacy &rarr; Settings &rarr; Business Integrations</strong> (or visit <a href="https://www.facebook.com/settings?tab=business_tools" target="_blank" rel="noopener noreferrer">facebook.com/settings?tab=business_tools</a>).</li>
+          <li>Locate <strong>Wealth Engine</strong> and click <strong>Remove</strong>.</li>
+          <li>For Instagram, you may also verify connected apps under <strong>Settings &rarr; Website permissions &rarr; Apps and websites</strong>.</li>
+        </ol>
+      </div>
+
+      <div class="step-card">
+        <h3><span class="step-num">4</span> Disconnect Pinterest</h3>
+        <ol>
+          <li>Sign in to Pinterest and go to <strong>Settings &rarr; Security and logins &rarr; Apps</strong>.</li>
+          <li>Locate <strong>Wealth Engine</strong> and click <strong>Revoke access</strong>.</li>
+        </ol>
+      </div>
+
+      <h2 id="delete-credentials">2. Permanently Delete Local OAuth Tokens &amp; Credentials</h2>
+      <p>To erase all locally encrypted tokens and API credentials from your Windows workstation:</p>
+      <ol>
+        <li><strong>Stop Wealth Engine:</strong> Exit the Wealth Engine desktop application (<code>wealthengine</code>) and stop the background worker (<code>wealthengine-worker</code>) if running.</li>
+        <li><strong>Delete Encrypted OAuth Token Bundles:</strong> Open your local Wealth Engine installation directory and delete the encrypted token files in <code>data/vault/</code> (for example, <code>oauth_tiktok.enc</code>, <code>oauth_youtube.enc</code>, <code>oauth_facebook.enc</code>, <code>oauth_instagram.enc</code>, <code>oauth_pinterest.enc</code>).</li>
+        <li><strong>Remove Windows Credential Manager Entries:</strong>
+          <ul>
+            <li>Open <strong>Windows Control Panel &rarr; User Accounts &rarr; Credential Manager &rarr; Windows Credentials</strong>.</li>
+            <li>Under <strong>Generic Credentials</strong>, locate all entries associated with the <code>WealthEngineAI</code> service namespace (including <code>__master_fernet_key_v1__</code>, <code>apikey:oauth_client_id:*</code>, <code>apikey:oauth_client_secret:*</code>, and <code>apikey:fred_api_key</code>).</li>
+            <li>Expand each entry and click <strong>Remove</strong>.</li>
+          </ul>
+        </li>
+      </ol>
+
+      <h2 id="delete-local-data">3. Delete All Local Databases, Logs &amp; Media Files</h2>
+      <p>If you wish to remove all local application records in addition to disconnecting social accounts:</p>
+      <ul>
+        <li>Remove the local SQLite database and compressed backups located in the application&rsquo;s <code>data/</code> directory.</li>
+        <li>Remove any locally rendered media, staging files, or fallback export packages in the application&rsquo;s <code>media_output/</code> directory.</li>
+        <li>If you registered the optional Windows startup task for unattended operation, remove the <code>WealthEngineAI</code> scheduled task in <strong>Windows Task Scheduler</strong>.</li>
+      </ul>
+      <p>
+        Note: Deleting local data from Wealth Engine does not automatically remove videos that were already published
+        to your public TikTok, YouTube, Facebook, Instagram, or Pinterest accounts. Previously published posts can be
+        managed or deleted directly within each platform.
+      </p>
+
+      <h2 id="email-request">4. Contact &amp; Assisted Deletion Requests</h2>
+      <p>
+        If you have previously communicated with us via email, need assistance verifying account disconnection, or wish
+        to submit a formal data deletion request for any support correspondence, please email:
+      </p>
+      <div class="callout">
+        <strong>Email:</strong> <a href="mailto:wealthengineai784@gmail.com?subject=Data%20Deletion%20%2F%20Account%20Disconnection%20Request">wealthengineai784@gmail.com</a><br>
+        <strong>Suggested Subject:</strong> <code>Data Deletion / Account Disconnection Request</code><br>
+        <strong>Response Time:</strong> We acknowledge and process verified requests within 7 business days (and delete any retained email correspondence within 30 days).
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-link" href="index.html">
+            <img class="brand-logo-sm" src="assets/logo.jpg" alt="Wealth Engine Logo">
+            <span class="brand-wordmark">WEALTH<span>ENGINE</span></span>
+          </a>
+          <p>
+            Local-first financial education research, AI-assisted documentary &amp; short-form media production, and
+            authorized social publishing platform.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Documentation</h4>
+          <ul>
+            <li><a href="index.html">Homepage</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="data-deletion.html">Account Disconnection &amp; Data Deletion</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact &amp; Support</h4>
+          <ul>
+            <li><a href="mailto:wealthengineai784@gmail.com">wealthengineai784@gmail.com</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Wealth Engine. All rights reserved.</span>
+        <span>Contact: <a href="mailto:wealthengineai784@gmail.com">wealthengineai784@gmail.com</a></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
